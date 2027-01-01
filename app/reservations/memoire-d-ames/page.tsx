@@ -44,21 +44,21 @@ const offerCatalogSchema = {
 };
 
 export const metadata: Metadata = {
-    title: "Réserver Mémoire d’Âmes | AVA Bien-Être",
+    title: "Mémoire d’Âmes · Liste d’attente | AVA Bien-Être",
     description:
         "Réservez le séjour Mémoire d’Âmes, du 17 au 21 décembre 2026 à Saint-Usuge : stage à 1 490 €, hébergement et pension complète à partir de 290 €.",
     alternates: { canonical: pagePath },
     openGraph: {
-        title: "Réserver Mémoire d’Âmes | AVA Bien-Être",
+        title: "Mémoire d’Âmes · Liste d’attente | AVA Bien-Être",
         description:
-            "Réservez Mémoire d’Âmes à Saint-Usuge : stage à 1 490 €, pension complète à partir de 290 €, séjour complet, réservations closes.",
+            "Le séjour Mémoire d’Âmes à Saint-Usuge est complet. Rejoignez la liste d’attente pour être prévenu si une place se libère.",
         url: pagePath,
         type: "website",
         images: [{ url: eventImageMeta, width: 1254, height: 1254, alt: "Mémoire d’Âmes — Pierre Yonas" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Réserver Mémoire d’Âmes | AVA Bien-Être",
+        title: "Mémoire d’Âmes · Liste d’attente | AVA Bien-Être",
         description: "Mémoire d’Âmes à Saint-Usuge : stage à 1 490 €, hébergement et pension complète à partir de 290 €.",
         images: [eventImageMeta],
     },

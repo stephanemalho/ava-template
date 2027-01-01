@@ -119,7 +119,7 @@ export default function LesLignesDuDestinReservationsPage() {
 
                 <section className="mt-12 rounded-2xl bg-muted/30 p-6 text-center md:p-10">
                     <h2 className="text-2xl font-bold">Déroulé de votre séjour</h2>
-                    <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">Accueil le 24 juin à partir de 18h, conférence de Christian Vidal, ateliers de présence et de conscience, transe auto-induite avec Aurélie AVA et Cindy MARIN, initiations au magnétisme, à la médiumnité, au tarot et à la chiromancie en deux groupes de huit. Clôture et départ le 28 juin à 12h.</p>
+                    <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">Accueil le 24 juin à partir de 18 h, conférence de Christian Vidal, ateliers de présence et de conscience, transe auto-induite avec Aurélie AVA et Cindy MARIN, initiations au magnétisme, à la médiumnité, au tarot et à la chiromancie en deux groupes de huit. Départ le 28 juin à 14 h après le déjeuner.</p>
                 </section>
 
                 <div className="mt-10 flex justify-center"><ReservationCartPill /></div>

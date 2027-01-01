@@ -295,6 +295,10 @@ export default async function ReservationsPage({ searchParams }: ReservationsPag
 
                                         {isReservationOpen(pkg) && pkg.availablePlaces > 0 ? (
                                             <ReservationPackageControls pkg={pkg} />
+                                        ) : pkg.waitlistPath ? (
+                                            <Button asChild className="mt-8">
+                                                <Link href={pkg.waitlistPath}>Rejoindre la liste d’attente</Link>
+                                            </Button>
                                         ) : (
                                             <p className="mt-8 text-sm font-medium text-muted-foreground">
                                                 Les réservations pour ce séjour sont closes.

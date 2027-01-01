@@ -285,7 +285,7 @@ export default function MemoireDAmesPage() {
                 <p className="max-w-2xl text-muted-foreground">Scannez le QR code ou ouvrez le formulaire pour demander des informations pratiques. L’équipe AVA Bien-être vous répondra directement.</p>
               </div>
               <LinkButton href={informationFormUrl} size="lg">Demander des informations</LinkButton>
-              <p className="text-xs text-muted-foreground">Ce formulaire est destiné aux demandes d’informations. Pour réserver votre place, utilisez la page de réservation ci-dessus.</p>
+              <p className="text-xs text-muted-foreground">Ce formulaire est destiné aux demandes d’informations. Pour rejoindre la liste d’attente, utilisez le formulaire de contact ci-dessus.</p>
             </div>
           </div>
         </section>

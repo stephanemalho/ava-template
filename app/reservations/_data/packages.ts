@@ -21,6 +21,7 @@ export type ReservationPackage = {
     endDate: string;
     bookingDeadline: string;
     bookingOpensAt?: string;
+    waitlistPath?: string;
     subtitle: string;
     price: number;
     originalPrice?: number;
@@ -58,7 +59,7 @@ export const reservationPackages: ReservationPackage[] = [
             "Tarifs hébergement et repas en pension complète : à partir de 290 € par personne, en supplément du stage (chambre individuelle ou partagée)",
             "Sur place : espaces de détente, hammam, piscine naturelle et parc de 7 hectares, le tout dans un écrin de nature préservé.",
             "Ateliers de présence et de conscience, transe auto-induite avec Aurélie AVA et Cindy MARIN",
-            "Du 24 juin à partir de 18h au 28 juin 2027 à 12h",
+            "Du 24 juin à partir de 18 h au 28 juin 2027 à 14 h après le déjeuner",
             "16 participants répartis en deux groupes de huit",
             "Conférence de Christian Vidal et ouverture du stage",
             "Initiations au magnétisme et à la médiumnité avec Pierre Yonas",
@@ -84,7 +85,8 @@ export const reservationPackages: ReservationPackage[] = [
         price: MEMOIRE_D_AMES_STANDARD_PRICE,
         depositPerPersonEuros: STRIPE_MEMOIRE_D_AMES_ACOMPTE_PER_PERSON_EUR,
         image: "/sejour-et-activite/mémoire-d-ames/affiche-memoire-d-ames-decembre-2026.jpeg",
-        badge: "COMPLET",
+        badge: "LISTE D’ATTENTE",
+        waitlistPath: "/memoire-d-ames#reservation",
         badgeColor: "bg-primary",
         features: [
             `Stage : ${MEMOIRE_D_AMES_STANDARD_PRICE.toLocaleString("fr-FR")} € par personne, hors hébergement et repas`,

@@ -7,7 +7,6 @@ import { Badge } from "@/components/ui/badge"
 import { LinkButton } from "@/components/link-button"
 
 const eventImage = "/sejour-et-activite/les-lignes-du-destin/affiche-les-lignes-du-destin.jpeg"
-const programmeImage = "/sejour-et-activite/les-lignes-du-destin/programme-les-lignes-du-destin.jpeg"
 const description = "Les lignes du destin, du 24 au 28 juin 2027 à l’Écolieu Ô Saveur de l’Instant en Bourgogne, avec Pierre Yonas et Christian Vidal. Stage Early Bird : 1 390 € par personne, hors hébergement et repas. Pension complète à partir de 290 € en supplément. Votre destin est-il écrit ?"
 
 export const metadata: Metadata = {
@@ -84,7 +83,7 @@ export default function LesLignesDuDestinPage() {
       </section>
         <section className="grid gap-6 md:grid-cols-3" aria-label="Informations pratiques du séjour">
           {[
-            { icon: CalendarDays, title: "24 au 28 juin 2027", text: "Accueil le jeudi à partir de 18h. Départ le lundi à 12h." },
+            { icon: CalendarDays, title: "24 au 28 juin 2027", text: "Accueil le jeudi à partir de 18 h. Départ le lundi à 14 h après le déjeuner." },
             { icon: Users, title: "16 participants", text: "Deux groupes de huit personnes pour les ateliers avec Pierre Yonas et Christian Vidal." },
             { icon: MapPin, title: "Écolieu Ô Saveur de l’Instant", text: "Saint-Usuge, Bourgogne." },
           ].map(({ icon: Icon, title, text }) => (
@@ -107,24 +106,23 @@ export default function LesLignesDuDestinPage() {
           <div className="grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {[
               { date: "Jeudi 24 juin", sessions: [
-                ["À partir de 18h", "Accueil des participants et installation."],
+                ["Après-midi", "Accueil des participants et installation."],
               ] },
               { date: "Vendredi 25 juin", sessions: [
-                ["Matin", "Conférence de Christian Vidal (1h) et ouverture du stage."],
+                ["Matin", "Conférence de Christian Vidal et ouverture du stage."],
                 ["Après-midi", "Ateliers de présence et de conscience, transe auto-induite avec Aurélie AVA et Cindy MARIN."],
               ] },
               { date: "Samedi 26 juin", sessions: [
-                ["9h30 – 12h30", "Groupe 1 : initiation au magnétisme avec Pierre Yonas. Groupe 2 : initiation au tarot avec le livre, avec Christian Vidal."],
+                ["Matin", "Groupe 1 : initiation au magnétisme avec Pierre Yonas. Groupe 2 : initiation au tarot avec le livre, avec Christian Vidal."],
                 ["Après-midi", "Groupe 1 : initiation au tarot avec le livre, avec Christian Vidal. Groupe 2 : initiation au magnétisme avec Pierre Yonas."],
               ] },
               { date: "Dimanche 27 juin", sessions: [
-                ["9h30 – 12h30", "Groupe 1 : initiation à la chiromancie avec Christian Vidal. Groupe 2 : initiation à la médiumnité avec Pierre Yonas."],
-                ["Après-midi", "Groupe 1 : initiation à la médiumnité avec Pierre Yonas. Groupe 2 : initiation à la chiromancie avec Christian Vidal."],
-                ["Temps de dédicaces", "Avec Pierre et Christian."],
+                ["Matin", "Groupe 1 : initiation à la chiromancie avec Christian Vidal. Groupe 2 : initiation à la médiumnité avec Pierre Yonas."],
+                ["Après-midi", "Groupe 1 : initiation à la médiumnité avec Pierre Yonas. Groupe 2 : initiation à la chiromancie avec Christian Vidal. Séance de dédicaces avec Pierre et Christian."],
               ] },
               { date: "Lundi 28 juin", sessions: [
-                ["Matinée", "Questions / Réponses et clôture du stage."],
-                ["12h", "Départ des participants."],
+                ["Matin", "Questions / Réponses et clôture du stage."],
+                ["Après-midi", "Départ après le déjeuner."],
               ] },
             ].map(({ date, sessions }) => (
               <Card key={date} className="h-full border-primary/20">
@@ -142,12 +140,6 @@ export default function LesLignesDuDestinPage() {
               </Card>
             ))}
           </div>
-          <figure className="mx-auto max-w-4xl">
-            <a href={programmeImage} target="_blank" rel="noopener noreferrer" className="block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary" aria-label="Ouvrir l’affiche du programme en grand (nouvel onglet)">
-              <Image src={programmeImage} alt="Programme du stage Les lignes du destin, du 24 au 28 juin 2027, détaillé ci-dessus" width={1254} height={1254} sizes="(max-width: 896px) 100vw, 896px" className="h-auto w-full rounded-2xl shadow-lg" />
-            </a>
-            <figcaption className="mt-3 text-center text-sm text-muted-foreground">Le programme en un coup d’œil — cliquez sur l’affiche pour l’agrandir.</figcaption>
-          </figure>
         </section>
 
         <section className="space-y-6 text-center" aria-labelledby="tarif-sejour">

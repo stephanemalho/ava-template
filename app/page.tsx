@@ -129,12 +129,12 @@ export default function HomePage() {
               <figcaption className="mt-2 text-xs text-muted-foreground">Crédit photo : Franck glenisson — <a href="https://www.franck-glenisson.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-primary">www.franck-glenisson.com</a></figcaption>
             </figure>
             <div className="space-y-5">
-              <Badge variant="outline" className="w-fit">Nouvel événement — Bourgogne</Badge>
+              <Badge variant="outline" className="w-fit">Complet · Liste d’attente</Badge>
               <h2 className="text-3xl font-bold text-primary md:text-4xl">Mémoire d’Âmes</h2>
               <p className="text-xl font-semibold">Stage de régression dans les vies antérieures</p>
               <p className="text-muted-foreground">Du 17 au 21 décembre 2026, Pierre YONAS, Aurélie AVA et Cindy MARIN vous accompagnent pendant trois jours d’enseignement autour de la découverte de soi, de la mémoire de l’âme et de l’exploration des vies antérieures.</p>
               <div className="flex flex-wrap gap-4 text-sm text-muted-foreground"><span className="inline-flex items-center gap-2"><CalendarDays className="h-4 w-4 text-primary" />17–21 décembre 2026</span><span className="inline-flex items-center gap-2"><MapPin className="h-4 w-4 text-primary" />Saint-Usuge, Bourgogne</span></div>
-              <Button asChild size="lg"><Link href="/memoire-d-ames">Découvrir l’événement</Link></Button>
+              <Button asChild size="lg"><Link href="/memoire-d-ames#reservation">Rejoindre la liste d’attente</Link></Button>
             </div>
           </div>
         </div>
